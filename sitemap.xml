@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://YOUR-USERNAME.github.io/mamacare/</loc></url>
-<url><loc>https://YOUR-USERNAME.github.io/mamacare/cycle.html</loc></url>
-<url><loc>https://YOUR-USERNAME.github.io/mamacare/pregnancy.html</loc></url>
-<url><loc>https://YOUR-USERNAME.github.io/mamacare/weight.html</loc></url>
-<url><loc>https://YOUR-USERNAME.github.io/mamacare/tools.html</loc></url>
-<url><loc>https://YOUR-USERNAME.github.io/mamacare/articles.html</loc></url>
-<url><loc>https://YOUR-USERNAME.github.io/mamacare/privacy.html</loc></url>
+  <url><loc>index.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>cycle.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>pregnancy.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>weight.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>tools.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>articles.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>privacy.html</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
 </urlset>
